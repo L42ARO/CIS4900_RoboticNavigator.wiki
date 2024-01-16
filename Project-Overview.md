@@ -2,6 +2,7 @@
 The primary objective of this independent study is to delve into the field of robotics, focusing on autonomous mapping and navigation within real life corridor-like environments.
 
 # Tasks
+
 - [ ] `Literature Review` : Conduct an extensive review of relevant literature on autonomous robot mapping, navigation, and landmark recognition within confined spaces.
 - [ ] `Algorithm Implementation` : Implement algorithms for autonomous mapping, localization and navigation  (Like occupancy grid maps and particle filter localization).
 - [ ] `Landmark Recognition` : Develop a system for the recognition of office landmarks, including doors and other relevant features using traditional computer vision.
@@ -12,6 +13,7 @@ The primary objective of this independent study is to delve into the field of ro
 - [ ] `Final Report` : Compile a comprehensive final report summarizing the research, including detailed explanations of implemented algorithms, experimental setups, results, and conclusions. Include a video demonstration showcasing the robot's autonomous mapping, navigation, and landmark recognition capabilities.
 
 # Timeline
+
 - `Weeks 1-2` Literature review and algorithm selection for mapping, localization and navigation
 - `Weeks 3-5` Algorithm implementation and initial testing with physical robot
 - `Weeks 6-8` Landmark recognition development and integration
