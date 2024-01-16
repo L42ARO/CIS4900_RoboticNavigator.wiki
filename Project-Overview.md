@@ -1,7 +1,7 @@
 # Objective 🧪
 The primary objective of this independent study is to delve into the field of robotics, focusing on autonomous mapping and navigation within real life corridor-like environments.
 
-# Tasks ✅
+# Project Tasks ✅
 
 - [ ] `Literature Review` : Conduct an extensive review of relevant literature on autonomous robot mapping, navigation, and landmark recognition within confined spaces.
 - [ ] `Algorithm Implementation` : Implement algorithms for autonomous mapping, localization and navigation  (Like occupancy grid maps and particle filter localization).
