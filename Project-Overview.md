@@ -12,9 +12,9 @@ The primary objective of this independent study is to delve into the field of ro
 - [ ] `Final Report` : Compile a comprehensive final report summarizing the research, including detailed explanations of implemented algorithms, experimental setups, results, and conclusions. Include a video demonstration showcasing the robot's autonomous mapping, navigation, and landmark recognition capabilities.
 
 # Timeline
-- Weeks 1-2: Literature review and algorithm selection for mapping, localization and navigation
-- Weeks 3-5: Algorithm implementation and initial testing with physical robot
-- Weeks 6-8: Landmark recognition development and integration
-- Weeks 10-12: Hardware integration of landmark recognition and testing
-- Weeks 13-16: Optional task exploration (learning of landmarks) and finalizing documentation
-- Week 17: Compilation of final report and video demonstration
+- `Weeks 1-2` Literature review and algorithm selection for mapping, localization and navigation
+- `Weeks 3-5` Algorithm implementation and initial testing with physical robot
+- `Weeks 6-8` Landmark recognition development and integration
+- `Weeks 10-12` Hardware integration of landmark recognition and testing
+- `Weeks 13-16` Optional task exploration (learning of landmarks) and finalizing documentation
+- `Week 17` Compilation of final report and video demonstration
