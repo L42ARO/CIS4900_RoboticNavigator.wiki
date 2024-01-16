@@ -21,4 +21,4 @@ The primary objective of this independent study is to delve into the field of ro
 - `Weeks 14-16` Optional task exploration (learning of landmarks) and finalizing documentation
 - `Week 17` Compilation of final report and video demonstration for acomplishments
 
-> * : week 10 is spring break
+> `*` : week 10 is spring break
